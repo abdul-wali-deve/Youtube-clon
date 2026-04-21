@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Youtube clon</title>
+  </head>
+  <body>
+    <header>
+      <div class="navbar flex justify-between">
+        <div class="menu-bar flex mt-8 gap-3">
+          <div
+            class="menu h-[50px] w-[50px] hover:bg-gray-200 flex justify-center items-center rounded-full text-[25px] mx-[8px] ml-6 mt-2"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </div>
+          <div class="youtube-icon flex mt-2">
+            <img
+              src="youtube-logologo.png"
+              alt="youtube-logo"
+              class="w-15 h-12"
+            />
+            <h1 class="text-[30px] font-bold">
+              Youtube <sup class="text-[15px] text-gray-600">PK</sup>
+            </h1>
+          </div>
+        </div>
+        <div class="search-bar flex mt-8">
+          <div
+            class="search-var border border-gray-400 rounded-full overflow-hidden w-[600px] flex justify-between w-[800px]"
+          >
+            <input
+              class="rounded-full text-[20px] font-bold p-3"
+              type="text"
+              placeholder="Search"
+            />
+            <button
+              class="px-6 py-2 bg-gray-100 hover:bg-gray-200 border-l border-gray-300"
+            >
+              <i
+                class="fa-solid fa-magnifying-glass text-gray-600 text-[30px]"
+              ></i>
+            </button>
+          </div>
+          <div
+            class="mic-icon text-[30px] w-15 hover:bg-gray-200 bg-gray-100 flex justify-center items-center rounded-full mx-4"
+          >
+            <i class="fa-solid fa-microphone text-[25px]"></i>
+          </div>
+        </div>
+
+        <div class="create-portion flex gap-3 mt-4">
+          <div
+            class="create bg-gray-200 w-[130px] h-[45px] flex rounded-full items-center justify-center mt-4"
+          >
+            <p class="plus text-[40px]">+</p>
+            <h2 class="create-t text-[20px] pt-1 px-2">Create</h2>
+          </div>
+          <div class="bell h-[40px] w-[40px] mt-6 mx-4">
+            <i class="fa-regular fa-bell text-[30px]"></i>
+          </div>
+          <div
+            class="A w-[40px] h-[40px] bg-green-900 rounded-full flex justify-center items-center mx-4 mt-4"
+          >
+            <h1 class="A2 text-[20px] text-white">A</h1>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="flex">
+      <div class="container w-75">
+        <div
+          class="hometag flex gap-8 mt-8 rounded-[10px] bg-gray-100 w-[240px] h-[50px] mx-6 items-center"
+        >
+          <i class="fa-solid fa-house text-[30px] ml-2"></i>
+          <h2 class="text-[23px] font-bold">Home</h2>
+        </div>
+        <div
+          class="shortstag flex gap-8 mt-8 rounded-[10px] bg-gray-100 w-[240px] h-[50px] mx-6 items-center"
+        >
+          <i class="fa-brands fa-tiktok text-[30px] ml-2"></i>
+          <h2 class="text-[23px]">Shorts</h2>
+        </div>
+        <hr class="w-64 text-gray-300 mt-8" />
+        <h1 class="text-[23px] font-bold mx-4 mt-8 mb-8 ml-8">Subscrption</h1>
+        <div
+          class="emam flex cursor-pointer items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <img class="w-8 rounded-full h-8" src="Emam.jpg" alt="emam photo" />
+          <h1 class="text-[23px]">Engineer</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <img class="w-8 rounded-full" src="Emam.jpg" alt="emam photo" />
+          <h1 class="text-[23px]">Engineer</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <img class="w-8 rounded-full" src="Emam.jpg" alt="emam photo" />
+          <h1 class="text-[23px]">Engineer</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <img class="w-8 rounded-full" src="Emam.jpg" alt="emam photo" />
+          <h1 class="text-[23px]">Engineer</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <img class="w-8 rounded-full" src="Emam.jpg" alt="emam photo" />
+          <h1 class="text-[23px]">Engineer</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <img class="w-8 rounded-full" src="Emam.jpg" alt="emam photo" />
+          <h1 class="text-[23px]">Engineer</h1>
+        </div>
+        <hr class="w-64 text-gray-300 mt-8" />
+        <h1 class="text-[23px] font-bold mx-4 mt-8 ml-9">You</h1>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <i class="fa-solid fa-clock-rotate-left text-[30px]"></i>
+          <h1 class="text-[23px]">History</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <i class="fa-solid fa-bars text-[30px]"></i>
+          <h1 class="text-[23px]">Playlist</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <i class="fa-regular fa-clock text-[30px]"></i>
+          <h1 class="text-[23px]">Watch Later</h1>
+        </div>
+        <div
+          class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <i class="fa-regular fa-thumbs-up text-[30px]"></i>
+          <h1 class="text-[23px]">Linked videos</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <i class="fa-regular fa-circle-play text-[30px]"></i>
+          <h1 class="text-[23px]">Your videos</h1>
+        </div>
+        <div
+          class="emam flex items-center cursor-pointer gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+        >
+          <i class="fa-solid fa-arrow-down text-[30px]"></i>
+          <h1 class="text-[23px]">Downloads</h1>
+        </div>
+      </div>
+      hi
+      <div class="main-container pl-6 mt-8">
+        <div class="Alll flex gap-6 ml-4">
+          <div
+            class="All w-12 h-12 cursor-pointer flex justify-center items-center text-[20px] text-white bg-gray-900 rounded-[10px]"
+          >
+            <h2>All</h2>
+          </div>
+          <div
+            class="All w-23 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Music</h2>
+          </div>
+          <div
+            class="All w-23 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Mixes</h2>
+          </div>
+          <div
+            class="All w-50 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Pakistani darama</h2>
+          </div>
+          <div
+            class="All w-23 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>T-sereis</h2>
+          </div>
+          <div
+            class="All w-45 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Movie Musical</h2>
+          </div>
+          <div
+            class="All w-23 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Ghazal</h2>
+          </div>
+          <div
+            class="All w-18 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>News</h2>
+          </div>
+          <div
+            class="All w-20 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Songs</h2>
+          </div>
+          <div
+            class="All w-18 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Hdrat</h2>
+          </div>
+           <div
+            class="All w-23 h-12 cursor-pointer flex justify-center items-center text-[20px] bg-gray-200 rounded-[10px]"
+          >
+            <h2>Music</h2>
+          </div>
+
+        </div>
+        <div class="main-portion flex justify-between mt-6 flex-wrap">
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="imgs-in-div">
+            <div
+              class="container-img hover:bg-gray-200 w-120 h-120 rounded-[10px]"
+            >
+              <div class="img flex justify-center rounded-full">
+                <img
+                  class="h-80 pt-3 w-110 mb-4 rounded-[20px]"
+                  src="Emam.jpg"
+                  alt="emam-img"
+                />
+              </div>
+              <div class="text&img flex">
+                <div
+                  class="emam flex items-center gap-12 mx-4 ml-9 hover:bg-gray-200 rounded-[10px] h-12"
+                >
+                  <img
+                    class="w-16 rounded-full mt-4"
+                    src="Emam.jpg"
+                    alt="emam photo"
+                  />
+                </div>
+                <div class="">
+                  <h1 class="text-[20px] font-bold">
+                    Engineer Muhammad Ali Mirza Latest Video
+                  </h1>
+                  <p class="text-gray-400 text-[18px]">
+                    Engineer Muhammad Ali Mirza-Offical
+                  </p>
+                  <p class="text-gray-400 text-[18px]">
+                    1.2m view .10 months ago
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
